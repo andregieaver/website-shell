@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+@source "../../../packages";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* ── Light Theme (default) ─────────────────────────────────────── */
+:root {
+  --color-bg: #fafafa;
+  --color-bg-surface: #ffffff;
+  --color-bg-surface-hover: #f4f4f5;
+  --color-bg-inset: #f4f4f5;
+  --color-bg-inverse: #18181b;
+
+  --color-border: #e4e4e7;
+  --color-border-strong: #d4d4d8;
+  --color-ring: #a1a1aa;
+
+  --color-text: #18181b;
+  --color-text-secondary: #52525b;
+  --color-text-muted: #a1a1aa;
+  --color-text-inverse: #fafafa;
+
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-accent-subtle: #eff6ff;
+
+  --color-success: #16a34a;
+  --color-success-subtle: #f0fdf4;
+  --color-warning: #ca8a04;
+  --color-warning-subtle: #fefce8;
+  --color-destructive: #dc2626;
+  --color-destructive-subtle: #fef2f2;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+/* ── Dark Theme ────────────────────────────────────────────────── */
+.dark {
+  --color-bg: #09090b;
+  --color-bg-surface: #18181b;
+  --color-bg-surface-hover: #27272a;
+  --color-bg-inset: #0a0a0b;
+  --color-bg-inverse: #fafafa;
+
+  --color-border: #27272a;
+  --color-border-strong: #3f3f46;
+  --color-ring: #52525b;
+
+  --color-text: #fafafa;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+  --color-text-inverse: #18181b;
+
+  --color-accent: #3b82f6;
+  --color-accent-hover: #60a5fa;
+  --color-accent-subtle: #172554;
+
+  --color-success: #22c55e;
+  --color-success-subtle: #052e16;
+  --color-warning: #eab308;
+  --color-warning-subtle: #422006;
+  --color-destructive: #ef4444;
+  --color-destructive-subtle: #450a0a;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+/* ── Global Styles ─────────────────────────────────────────────── */
+html {
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+body {
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: var(--radius-lg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
